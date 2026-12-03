@@ -16,10 +16,13 @@
   ],
   "author": "Jakub Horák",
   "license": "MIT",
+  "engines": {
+    "node": ">=26"
+  },
   "dependencies": {
     "ask-sdk-core": "2.14.0",
     "ask-sdk-model": "1.86.0",
-    "axios": "1.21.1",
-    "dateformat": "5.0.3"
+    "axios": "1.22.0",
+    "dateformat": "5.0.5"
   }
 }

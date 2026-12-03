@@ -532,9 +532,7 @@ function detectBundesland(c) {
     return 'Deutschland';
 }
 
-const skillBuilder = Alexa.SkillBuilders.custom();
-
-export const handler = skillBuilder
+const skill = Alexa.SkillBuilders.custom()
     .addRequestHandlers(
         GetNewFactHandler,
         HelpHandler,
@@ -544,4 +542,7 @@ export const handler = skillBuilder
     )
     .addErrorHandlers(ErrorHandler)
     .withApiClient(new Alexa.DefaultApiClient())
-    .lambda();
+    .create();
+
+// Lambda Node.js 24+ runtimes reject callback-style handlers, so the SDK's lambda() helper cannot be used.
+export const handler = async (event, context) => skill.invoke(event, context);
