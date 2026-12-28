@@ -22,7 +22,7 @@
   "dependencies": {
     "ask-sdk-core": "2.14.0",
     "ask-sdk-model": "1.86.0",
-    "axios": "1.22.0",
+    "axios": "1.23.0",
     "dateformat": "5.0.5"
   }
 }
